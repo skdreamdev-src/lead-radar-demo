@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business Development Partner - 20% commission</title>
+<meta name="claude:search" content="A dark one-page demo of a business development lead pipeline for a software team, filled with sample data. It shows buying-signal cards, a kanban board of scored leads that open a pop-up tech brief, an EU e-invoicing deadline timeline, an outreach funnel chart and a per-milestone commission tracker with a calculator. Similar to a sales CRM dashboard or SaaS landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Lead Radar home">
+    <span class="brand-mark" aria-hidden="true"><i></i></span>Lead Radar
+  </a>
+  <nav class="nav-links">
+    <a href="#how">How it works</a>
+    <a href="#signals">Signals</a>
+    <a href="#pipeline">Pipeline</a>
+    <a href="#brief">Tech brief</a>
+    <a href="#funnel">Funnel</a>
+    <a href="#commission">Commission</a>
+  </nav>
+  <span class="demo-badge">Demo · sample data</span>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-poster.jpg">
+    <source src="assets/hero.webm" type="video/webm">
+    <source src="assets/hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero-shade"></div>
+  <div class="hero-inner">
+    <p class="eyebrow reveal">Business Development Partner · 20% commission</p>
+    <h1 class="reveal">Qualified software leads,<br><span class="grad">delivered with a tech brief.</span></h1>
+    <p class="hero-lead reveal">Buying signals → scored leads → a one-page scope → your team closes.<br>Commission paid per milestone, right here on Freelancer.</p>
+    <div class="cta reveal">
+      <a class="btn primary" href="#pipeline">View pipeline</a>
+      <a class="btn ghost" href="#brief">See a tech brief</a>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat reveal"><span class="stat-label">Leads researched</span><span class="stat-value" data-count="128">0</span></div>
+    <div class="stat reveal"><span class="stat-label">Scored 70+</span><span class="stat-value" data-count="10">0</span></div>
+    <div class="stat reveal"><span class="stat-label">Open pipeline</span><span class="stat-value" data-count="377" data-prefix="€" data-suffix="K">0</span></div>
+    <div class="stat reveal"><span class="stat-label">Commission paid</span><span class="stat-value" data-count="4032" data-prefix="€">0</span></div>
+  </div>
+  <a class="scroll-cue" href="#how" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" id="how">
+  <div class="wrap">
+    <p class="kicker reveal">How it works</p>
+    <h2 class="reveal">From a buying signal to a paid milestone</h2>
+    <p class="sub reveal">You build. I find, check and brief. Every lead arrives half-sold.</p>
+    <ol class="steps">
+      <li class="step reveal"><span class="step-n">01</span><h3>Signal</h3><p>Spot a company that needs software now: funding, hiring, old site, bad app reviews, a legal deadline.</p></li>
+      <li class="step reveal"><span class="step-n">02</span><h3>Score</h3><p>Rate it 0–100 on budget, authority, need, timing and tech fit. Only 70+ moves on.</p></li>
+      <li class="step reveal"><span class="step-n">03</span><h3>Brief</h3><p>Write a one-page tech scope: what to build, stack, rough size, risks.</p></li>
+      <li class="step reveal"><span class="step-n">04</span><h3>Intro</h3><p>Warm handoff to your team with the brief attached. You run the call and close.</p></li>
+      <li class="step reveal"><span class="step-n">05</span><h3>Commission</h3><p>20% of net on every client payment, released as a Freelancer milestone.</p></li>
+    </ol>
+    <div class="steps-line" aria-hidden="true"><span></span></div>
+  </div>
+</section>
+
+<!-- SIGNALS -->
+<section class="section alt" id="signals">
+  <div class="wrap signals-head">
+    <div>
+      <p class="kicker reveal">Buying signals radar</p>
+      <h2 class="reveal">Five signals that mean "budget is ready"</h2>
+      <p class="sub reveal">No cold lists. Every lead starts with a reason to buy this quarter.</p>
+    </div>
+    <div class="radar reveal" aria-hidden="true">
+      <div class="radar-sweep"></div>
+      <span class="blip" style="--x:68%;--y:28%;--d:0s"></span>
+      <span class="blip" style="--x:30%;--y:62%;--d:.9s"></span>
+      <span class="blip" style="--x:58%;--y:72%;--d:1.7s"></span>
+      <span class="blip" style="--x:38%;--y:34%;--d:2.4s"></span>
+    </div>
+  </div>
+  <div class="wrap cards">
+    <article class="card reveal">
+      <div class="card-img" style="background-image:url(assets/sig-startups.jpg)"></div>
+      <div class="card-body"><h3>Funded startups</h3><p>Just raised a round and need a product fast.</p><div class="card-meta"><b>3</b> active leads</div></div>
+    </article>
+    <article class="card reveal">
+      <div class="card-img" style="background-image:url(assets/sig-hiring.jpg)"></div>
+      <div class="card-body"><h3>Hiring developers</h3><p>Open dev roles for months. A team is faster than a hire.</p><div class="card-meta"><b>3</b> active leads</div></div>
+    </article>
+    <article class="card reveal">
+      <div class="card-img" style="background-image:url(assets/sig-oldsite.jpg)"></div>
+      <div class="card-body"><h3>Outdated websites</h3><p>Slow, old stack, broken checkout. Losing sales every day.</p><div class="card-meta"><b>2</b> active leads</div></div>
+    </article>
+    <article class="card reveal">
+      <div class="card-img" style="background-image:url(assets/sig-apps.jpg)"></div>
+      <div class="card-body"><h3>Low-rated apps</h3><p>1–2 star reviews saying "crashes" or "slow".</p><div class="card-meta"><b>2</b> active leads</div></div>
+    </article>
+    <article class="card reveal">
+      <div class="card-img" style="background-image:url(assets/sig-einvoice.jpg)"></div>
+      <div class="card-body"><h3>E-invoicing deadlines</h3><p>EU rules force a software change by a fixed date.</p><div class="card-meta"><b>5</b> active leads</div></div>
+    </article>
+  </div>
+</section>
+
+<!-- PIPELINE -->
+<section class="section" id="pipeline">
+  <div class="wrap">
+    <p class="kicker reveal">Lead pipeline</p>
+    <h2 class="reveal">Every lead, its stage and its score</h2>
+    <p class="sub reveal">Click a card to open its brief. Filter by signal.</p>
+    <div class="chips reveal" id="chips" role="toolbar" aria-label="Filter by signal"></div>
+    <div class="board" id="board"></div>
+  </div>
+</section>
+
+<!-- TECH BRIEF -->
+<section class="section brief-band" id="brief">
+  <video class="band-video" autoplay muted loop playsinline>
+    <source src="assets/code.webm" type="video/webm">
+    <source src="assets/code.mp4" type="video/mp4">
+  </video>
+  <div class="band-shade"></div>
+  <div class="wrap brief-grid">
+    <div class="brief-intro">
+      <p class="kicker reveal">Sample tech brief</p>
+      <h2 class="reveal">One page. Your team knows what to quote before the first call.</h2>
+      <p class="sub reveal">Every qualified lead comes with this. Less time on discovery, faster proposals, higher close rate.</p>
+      <div class="brief-photo reveal" style="background-image:url(assets/brief.jpg)"></div>
+    </div>
+    <article class="brief-card reveal" aria-label="Tech brief: Norra Ledger">
+      <header class="brief-top">
+        <img src="assets/flags/se.png" alt="" class="flag">
+        <div>
+          <h3>Norra Ledger</h3>
+          <span class="muted">Accounting SaaS · Sweden · Lead #006</span>
+        </div>
+        <div class="score-ring" style="--v:82"><span>82</span><small>score</small></div>
+      </header>
+      <div class="brief-row"><span class="brief-k">Signal</span><span>Their Belgian customers must send Peppol e-invoices (mandatory since Jan 2026).</span></div>
+      <div class="brief-row"><span class="brief-k">Need</span><span>Peppol access point integration inside their invoicing module.</span></div>
+      <div class="brief-row"><span class="brief-k">Scope</span>
+        <ul>
+          <li>Peppol BIS Billing 3.0 (UBL 2.1) invoice generator</li>
+          <li>Access point API: send, receive, delivery status</li>
+          <li>Admin log, retry queue, validation errors</li>
+        </ul>
+      </div>
+      <div class="brief-row"><span class="brief-k">Stack</span><span class="tags"><i>.NET 8 / C#</i><i>PostgreSQL</i><i>Docker</i><i>REST + webhooks</i></span></div>
+      <div class="brief-row"><span class="brief-k">Size</span><span><b>6–8 weeks</b> · est. <b>€24–32K</b></span></div>
+      <div class="brief-row"><span class="brief-k">Risk</span><span>Legacy invoice data model; plan a 2-hour mapping workshop.</span></div>
+      <div class="meters" aria-label="Score breakdown">
+        <div class="meter"><span>Budget</span><div class="track"><div class="fill" data-v="16"></div></div><b>16/20</b></div>
+        <div class="meter"><span>Authority</span><div class="track"><div class="fill" data-v="18"></div></div><b>18/20</b></div>
+        <div class="meter"><span>Need</span><div class="track"><div class="fill" data-v="19"></div></div><b>19/20</b></div>
+        <div class="meter"><span>Timing</span><div class="track"><div class="fill" data-v="15"></div></div><b>15/20</b></div>
+        <div class="meter"><span>Tech fit</span><div class="track"><div class="fill" data-v="14"></div></div><b>14/20</b></div>
+      </div>
+      <footer class="brief-next"><span class="dot-live"></span>Next step: 30-min intro call with your tech lead</footer>
+    </article>
+  </div>
+</section>
+
+<!-- E-INVOICING CAMPAIGN -->
+<section class="section alt" id="campaign">
+  <div class="wrap">
+    <p class="kicker reveal">Campaign · EU e-invoicing</p>
+    <h2 class="reveal">Deadlines create buyers</h2>
+    <p class="sub reveal">Companies must change their software before a fixed date. Urgent need, short sales cycle. Dates to re-check before each pitch.</p>
+    <div class="timeline">
+      <div class="tl-track"><span class="tl-fill"></span><span class="tl-now" style="--p:46%"><em>Now</em></span></div>
+      <div class="tl-item reveal done edge-l" style="--p:4%"><img src="assets/flags/be.png" alt="" class="flag"><b>Belgium</b><span>Jan 2026</span><small>B2B e-invoicing via Peppol</small></div>
+      <div class="tl-item reveal done low" style="--p:12%"><img src="assets/flags/pl.png" alt="" class="flag"><b>Poland</b><span>Feb–Apr 2026</span><small>KSeF national system</small></div>
+      <div class="tl-item reveal done" style="--p:35%"><img src="assets/flags/fr.png" alt="" class="flag"><b>France</b><span>Sep 2026</span><small>All firms must receive</small></div>
+      <div class="tl-item reveal next low" style="--p:50%"><img src="assets/flags/de.png" alt="" class="flag"><b>Germany</b><span>Jan 2027</span><small>Issue duty, turnover &gt; €800K</small></div>
+      <div class="tl-item reveal next" style="--p:81%"><img src="assets/flags/fr.png" alt="" class="flag"><b>France</b><span>Sep 2027</span><small>SMEs must issue</small></div>
+      <div class="tl-item reveal next low edge-r" style="--p:96%"><img src="assets/flags/de.png" alt="" class="flag"><b>Germany</b><span>Jan 2028</span><small>All firms must issue</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- FUNNEL -->
+<section class="section" id="funnel">
+  <div class="wrap funnel-grid">
+    <div>
+      <p class="kicker reveal">Monthly target</p>
+      <h2 class="reveal">The math behind one closed deal</h2>
+      <p class="sub reveal">Targeted outreach only. Hover a bar for its conversion rate.</p>
+      <div class="funnel-kpis">
+        <div class="kpi reveal"><span class="stat-label">Reply rate</span><b>6%</b></div>
+        <div class="kpi reveal"><span class="stat-label">Qualified of replies</span><b>33%</b></div>
+        <div class="kpi reveal"><span class="stat-label">Win rate on proposals</span><b>33%</b></div>
+      </div>
+    </div>
+    <figure class="chart reveal" aria-labelledby="funnel-title">
+      <figcaption id="funnel-title" class="chart-title">Outreach funnel, per month <span class="muted">· target</span></figcaption>
+      <div class="funnel" id="funnelChart"></div>
+      <div class="axis" id="funnelAxis" aria-hidden="true"></div>
+      <div class="tooltip" id="tip" role="status" hidden></div>
+      <details class="table-view">
+        <summary>View as table</summary>
+        <table id="funnelTable"><thead><tr><th>Stage</th><th>Count</th><th>From previous</th></tr></thead><tbody></tbody></table>
+      </details>
+    </figure>
+  </div>
+</section>
+
+<!-- COMMISSION -->
+<section class="section alt" id="commission">
+  <div class="wrap">
+    <p class="kicker reveal">Commission tracker</p>
+    <h2 class="reveal">Transparent, per milestone</h2>
+    <p class="sub reveal">Won deal: Halden Systems · private cloud on Proxmox · €32,000 in 3 milestones.</p>
+    <div class="comm-grid">
+      <div class="comm-table reveal">
+        <table>
+          <thead><tr><th>Milestone</th><th class="num">Client paid</th><th class="num">Platform fee (10%)</th><th class="num">Net</th><th class="num">20% commission</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>M1 · Cluster design</td><td class="num">€9,600</td><td class="num">−€960</td><td class="num">€8,640</td><td class="num"><b>€1,728</b></td><td><span class="status good"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" /></svg>Paid</span></td></tr>
+            <tr><td>M2 · Build + migration</td><td class="num">€12,800</td><td class="num">−€1,280</td><td class="num">€11,520</td><td class="num"><b>€2,304</b></td><td><span class="status good"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" /></svg>Paid</span></td></tr>
+            <tr><td>M3 · Backups + handover</td><td class="num">€9,600</td><td class="num">−€960</td><td class="num">€8,640</td><td class="num"><b>€1,728</b></td><td><span class="status warn"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3.2l2 1.3"/></svg>Pending</span></td></tr>
+          </tbody>
+          <tfoot><tr><td>Total</td><td class="num">€32,000</td><td class="num">−€3,200</td><td class="num">€28,800</td><td class="num"><b>€5,760</b></td><td></td></tr></tfoot>
+        </table>
+        <ul class="terms">
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" /></svg>Paid as a milestone on Freelancer</li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" /></svg>Registered lead stays mine for 12 months</li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" /></svg>20% on repeat work from the same client</li>
+        </ul>
+      </div>
+      <div class="calc reveal">
+        <div class="calc-photo" style="background-image:url(assets/won.jpg)"></div>
+        <div class="calc-body">
+          <h3>Commission calculator</h3>
+          <label>Client milestone (€)<input id="calcAmount" type="text" inputmode="numeric" value="10000"></label>
+          <label>Platform fee (%)<input id="calcFee" type="text" inputmode="numeric" value="10"></label>
+          <div class="calc-out">
+            <div><span class="stat-label">Net</span><b id="calcNet">€9,000</b></div>
+            <div><span class="stat-label">Your 20%</span><b id="calcCom" class="big">€1,800</b></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <span class="brand small"><span class="brand-mark" aria-hidden="true"><i></i></span>Lead Radar</span>
+    <span class="muted">Business Development Partner - 20% commission · Demo with sample data</span>
+  </div>
+</footer>
+
+<!-- LEAD MODAL -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal-x" data-close aria-label="Close">×</button>
+    <header class="brief-top">
+      <img id="mFlag" src="" alt="" class="flag">
+      <div><h3 id="mTitle"></h3><span class="muted" id="mSub"></span></div>
+      <div class="score-ring" id="mRing"><span id="mScore"></span><small>score</small></div>
+    </header>
+    <div class="brief-row"><span class="brief-k">Signal</span><span id="mSignal"></span></div>
+    <div class="brief-row"><span class="brief-k">Need</span><span id="mNeed"></span></div>
+    <div class="brief-row"><span class="brief-k">Scope</span><ul id="mScope"></ul></div>
+    <div class="brief-row"><span class="brief-k">Value</span><span id="mValue"></span></div>
+    <footer class="brief-next"><span class="dot-live"></span><span id="mNext"></span></footer>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
